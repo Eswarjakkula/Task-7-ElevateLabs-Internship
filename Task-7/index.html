@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-7</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>👥 User Directory</h1>
+            <p>Fetching user data from JSONPlaceholder API</p>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="loadBtn" onclick="fetchUsers()">
+                🔄 Load Users
+            </button>
+            <button class="btn" id="reloadBtn" onclick="reloadUsers()" style="display: none;">
+                ↻ Reload Data
+            </button>
+        </div>
+
+        <div id="stats" class="stats" style="display: none;">
+            <h3 id="userCount">0 Users Loaded</h3>
+            <p>Data fetched successfully from API</p>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <div class="loading-text">Fetching user data...</div>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <h3>❌ Error Loading Data</h3>
+            <p id="errorMessage"></p>
+            <button class="btn" onclick="fetchUsers()" style="margin-top: 15px;">
+                🔄 Try Again
+            </button>
+        </div>
+
+        <div id="usersContainer" class="users-grid"></div>
+    </div>
+</body>
+</html>
